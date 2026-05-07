@@ -1,0 +1,3 @@
+git branch -M main
+git remote add origin https://github.com/Ameen6363/luxor-store.git
+git push -u origin main
